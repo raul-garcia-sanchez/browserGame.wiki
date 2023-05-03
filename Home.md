@@ -9,7 +9,7 @@
 ## Paleta de colors pàgina
 ![look feel](https://user-images.githubusercontent.com/95907379/234665638-0e1330f6-2b8e-4df3-93e2-31be7210b95d.PNG)
 ## Colors de alertes
-![image](https://user-images.githubusercontent.com/95907379/236055703-3cb7c0ef-b07c-41e3-8ba9-fc09185172f7.png)
+![image](https://user-images.githubusercontent.com/95907379/236055839-c2388087-b1c8-4c9c-ab55-13c34ae16655.png)
 
 ## CSS Framework
 
