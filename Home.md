@@ -1,6 +1,6 @@
 # Base de dades
 
-![Browser Game](https://user-images.githubusercontent.com/95907379/234664192-bddbc5f7-c87f-4b8d-a6a8-06183cde24eb.png)
+![Browser Game (1)](https://user-images.githubusercontent.com/95907379/236053700-47073a28-4dd3-4e4f-8f2f-e39a82036fd9.png)
 
 
 
